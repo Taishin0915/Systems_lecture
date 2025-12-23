@@ -1,0 +1,228 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-100 text-gray-800 antialiased;
+  }
+}
+
+@layer components {
+
+  /* コンテナ */
+  .container {
+    @apply mx-auto p-5;
+    max-width: 1200px;
+  }
+
+  /* ナビゲーション */
+  .navbar {
+    @apply bg-slate-800 text-white py-4 shadow sticky top-0 z-50;
+  }
+
+  .navbar .container {
+    @apply flex justify-between items-center py-0;
+  }
+
+  .nav-brand a {
+    @apply text-white no-underline text-2xl font-bold;
+  }
+
+  .nav-menu {
+    @apply flex gap-6 items-center list-none;
+  }
+
+  .nav-menu a {
+    @apply text-white no-underline transition-opacity duration-300 hover:opacity-80;
+  }
+
+  .user-info {
+    @apply text-gray-100 font-medium;
+  }
+
+  /* ボタン */
+  .btn {
+    @apply inline-block px-4 py-2 border-0 rounded cursor-pointer no-underline text-base transition-colors duration-300;
+  }
+
+  .btn-primary {
+    @apply bg-blue-500 text-white hover:bg-blue-600;
+  }
+
+  .btn-success {
+    @apply bg-green-600 text-white hover:bg-green-700;
+  }
+
+  .btn-danger {
+    @apply bg-red-500 text-white hover:bg-red-700;
+  }
+
+  .btn-secondary {
+    @apply bg-gray-400 text-white hover:bg-gray-500;
+  }
+
+  /* フォーム */
+  .form-group {
+    @apply mb-4;
+  }
+
+  .form-group label {
+    @apply block mb-2 font-medium;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    @apply w-full p-2 border border-gray-300 rounded text-base focus:outline-none focus:border-blue-500 focus:ring-1 focus:ring-blue-500;
+  }
+
+  /* フラッシュメッセージ */
+  .flash-messages {
+    @apply mb-4;
+  }
+
+  .flash-message {
+    @apply p-4 rounded mb-2 border;
+  }
+
+  .flash-success {
+    @apply bg-green-100 text-green-800 border-green-200;
+  }
+
+  .flash-error {
+    @apply bg-red-100 text-red-800 border-red-200;
+  }
+
+  .flash-info {
+    @apply bg-blue-100 text-blue-800 border-blue-200;
+  }
+
+  /* カード */
+  .card {
+    @apply bg-white rounded-lg p-6 shadow mb-4;
+  }
+
+  .card h2 {
+    @apply text-2xl mb-4 text-slate-800 font-bold;
+  }
+
+  /* テーブル */
+  .table {
+    @apply w-full border-collapse bg-white rounded-lg overflow-hidden shadow;
+  }
+
+  .table th,
+  .table td {
+    @apply p-4 text-left border-b border-gray-200;
+  }
+
+  .table th {
+    @apply bg-gray-50 font-semibold text-slate-700;
+  }
+
+  .table tr:hover {
+    @apply bg-gray-50;
+  }
+
+  /* 検索ボックス */
+  .search-box {
+    @apply mb-6;
+  }
+
+  .search-box input {
+    @apply w-full p-3 border border-gray-300 rounded shadow-sm focus:outline-none focus:border-blue-500;
+    max-width: 400px;
+  }
+
+  /* ページネーション */
+  .pagination {
+    @apply flex justify-center gap-2 mt-8;
+  }
+
+  .pagination a,
+  .pagination span {
+    @apply py-2 px-4 border border-gray-300 rounded no-underline text-gray-700 bg-white;
+  }
+
+  .pagination a:hover {
+    @apply bg-gray-50;
+  }
+
+  .pagination .active {
+    @apply bg-blue-500 text-white border-blue-500;
+  }
+
+  /* フッター */
+  .footer {
+    @apply bg-slate-800 text-white py-8 mt-12 text-center;
+  }
+
+  .footer .container {
+    @apply px-5;
+  }
+
+  /* ステータスバッジ */
+  .status-badge {
+    @apply inline-block px-3 py-1 rounded-full text-sm font-medium;
+  }
+
+  .status-pending {
+    @apply bg-yellow-100 text-yellow-800;
+  }
+
+  .status-confirmed,
+  .status-returned {
+    @apply bg-green-100 text-green-800;
+  }
+
+  .status-cancelled,
+  .status-overdue {
+    @apply bg-red-100 text-red-800;
+  }
+
+  .status-active {
+    @apply bg-cyan-100 text-cyan-800;
+  }
+
+  /* グリッドレイアウト */
+  .grid {
+    display: grid;
+    gap: 1.5rem;
+    margin-top: 1.5rem;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  }
+
+  /* 本のカード */
+  .book-card {
+    @apply bg-white rounded-lg p-6 shadow transition-all duration-200 hover:-translate-y-0.5 hover:shadow-lg;
+  }
+
+  .book-card h3 {
+    @apply text-lg font-bold mb-2 text-slate-800;
+  }
+
+  .book-card p {
+    @apply text-gray-600 mb-2;
+  }
+
+  /* 統計カード */
+  .stats-grid {
+    display: grid;
+    gap: 1.5rem;
+    margin-bottom: 2rem;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  }
+
+  .stat-card {
+    @apply bg-white rounded-lg p-6 shadow text-center;
+  }
+
+  .stat-card h3 {
+    @apply text-4xl text-blue-500 mb-2 font-bold;
+  }
+
+  .stat-card p {
+    @apply text-gray-500 text-sm;
+  }
+}
